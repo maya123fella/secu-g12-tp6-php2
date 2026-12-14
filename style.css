@@ -1,0 +1,166 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #222;
+}
+
+.container,
+.form-container,
+.json-container {
+    width: 90%;
+    max-width: 850px;
+    margin: 40px auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th {
+    padding: 10px;
+    background: #087eae;
+    color: white;
+    text-align: center;
+}
+
+td {
+    padding: 9px;
+    border: 1px solid #dddddd;
+}
+
+tbody tr:nth-child(even) {
+    background: #f7f7f7;
+}
+
+.col_number,
+.col_chkbox {
+    text-align: center;
+}
+
+.col_text {
+    text-align: left;
+}
+
+#p1,
+#p3 {
+    background: #eeeeee;
+    font-size: 13px;
+}
+
+#p3 {
+    text-align: right;
+}
+
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.button {
+    display: inline-block;
+    padding: 9px 16px;
+    border: none;
+    border-radius: 2px;
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.console {
+    background: #b58a00;
+}
+
+.delete {
+    background: #d71920;
+}
+
+.add {
+    background: #159447;
+}
+
+.cancel,
+.return {
+    background: #087eae;
+}
+
+.form-container {
+    max-width: 500px;
+    padding: 25px;
+    border: 1px solid #cccccc;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    align-items: center;
+    gap: 18px 12px;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #aaaaaa;
+}
+
+.form-actions {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.json-container {
+    padding: 20px;
+    border: 1px solid #cccccc;
+}
+
+pre {
+    overflow-x: auto;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.json-container .return {
+    display: block;
+    width: fit-content;
+    margin: 20px auto 0;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px 5px;
+    }
+
+    .container,
+    .form-container,
+    .json-container {
+        width: 100%;
+        margin: 15px auto;
+    }
+
+    table {
+        font-size: 11px;
+    }
+
+    th,
+    td {
+        padding: 6px 3px;
+    }
+
+    .actions {
+        flex-wrap: wrap;
+    }
+}
